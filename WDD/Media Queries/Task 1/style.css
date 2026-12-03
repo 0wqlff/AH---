@@ -1,0 +1,36 @@
+@media screen and (max-width: 10000px) {
+    .example1{
+        display:block;
+    }
+    .example2{
+        display:none;
+    }
+    .example3{
+        display:none;
+    }
+}
+@media screen and (max-width: 900px) {
+    .example1{
+        display:none;
+    }
+    .example2{
+        display:block;
+    }
+    .example3{
+        display:none;
+    }
+}
+    
+@media screen and (max-width: 400px) {
+    .example1{
+        display:none;
+    }
+    .example2{
+        display:none;
+    }
+    .example3{
+        display:block;
+    }
+}
+    
+
